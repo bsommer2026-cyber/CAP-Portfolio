@@ -1,0 +1,64 @@
+body {
+  background: darkred;
+  text-align: center;
+}
+h1 {
+  color: lightpink;
+  font-family: sans-serif;
+}
+h2 {
+  background-color: lightpink;
+  width: 300px;
+  text-align: center;
+}
+
+p {
+  background-color: lightpink;
+  text-align: left;
+  color: darkred;
+  width: 450px;
+  font-size: 20px;
+  font-family: georgia;
+}
+img {
+  float: right;
+  height: 350px;
+}
+.about-container {
+  display: flex;
+  justify-content: center;
+  justify-content: space-evenly;
+}
+.growth-container {
+   display: flex;
+  justify-content: center;
+  justify-content: space-evenly;
+}
+.best-work-container {
+   display: flex;
+  justify-content: center;
+  justify-content: space-evenly;
+}
+.future-container {
+    display: flex;
+  justify-content: center;
+  justify-content: space-evenly;
+}
+ul {
+  list-style-type: none;
+  margin: 0 auto; 
+  padding: 0;
+  width: 100%;
+  background-color: lightpink;
+  text-align: center;
+}
+li a:hover {
+  background-color: darkred;
+  color: lightpink;
+}
+.container{
+  justify-content: center;
+  display: flex;
+    align-items: center;
+  align-content: center;
+}
